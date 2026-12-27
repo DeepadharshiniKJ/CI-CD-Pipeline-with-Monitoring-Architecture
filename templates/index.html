@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NeuroNova — an AI-powered creative thinking studio.">
+  <title>NeuroNova — AI Creative Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <nav class="nav">
+    <a class="brand" href="#"><span class="brand-mark">✳</span> neuro<span>nova</span></a>
+    <div class="nav-links"><a href="#features">Features</a><a href="#studio">AI Studio</a><a href="#about">About</a></div>
+    <a class="nav-cta" href="#studio">Launch studio <span>↗</span></a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR CREATIVE INTELLIGENCE SPACE</div>
+        <h1>Ideas become<br><span class="gradient-text">extraordinary.</span></h1>
+        <p class="hero-description">A calmer, brighter space to explore ideas, solve problems, and turn your next big thought into a plan.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#studio">Explore the studio <span>→</span></a><a class="text-link" href="#features">Discover more ↓</a></div>
+        <div class="social-proof"><div class="avatar-stack"><i>N</i><i>A</i><i>✦</i></div><span>Think boldly. Build thoughtfully.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract animated AI orb">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="orb"><div class="orb-core"></div><div class="orb-shine"></div></div>
+        <div class="float-card card-top"><span class="mini-icon">✧</span><span>Creative mode</span><b>ACTIVE</b></div>
+        <div class="float-card card-bottom"><span class="wave">〰</span><span>Ideas in motion</span></div>
+        <div class="spark spark-one">✦</div><div class="spark spark-two">·</div><div class="spark spark-three">✧</div>
+      </div>
+    </section>
+
+    <section class="metrics">
+      <div><strong>01</strong><span>One clear idea</span></div><div><strong>∞</strong><span>Ways to explore</span></div><div><strong>24/7</strong><span>Your thinking space</span></div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading"><div class="eyebrow">A BETTER WAY TO THINK</div><h2>Make room for <span class="gradient-text">what's next.</span></h2><p>Simple tools. Thoughtful answers. Momentum that feels natural.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon violet">✧</div><h3>Explore possibilities</h3><p>Turn a rough thought into fresh directions, concepts, and creative starting points.</p><span class="card-number">01 / DISCOVER</span></article>
+        <article class="feature-card"><div class="feature-icon blue">⌘</div><h3>Find your focus</h3><p>Organise complex questions into manageable steps and useful next actions.</p><span class="card-number">02 / CLARIFY</span></article>
+        <article class="feature-card"><div class="feature-icon pink">↗</div><h3>Move forward</h3><p>Build momentum with practical suggestions you can adapt to your own goals.</p><span class="card-number">03 / CREATE</span></article>
+      </div>
+    </section>
+
+    <section class="studio-section" id="studio">
+      <div class="studio-panel">
+        <div class="studio-intro"><div class="eyebrow"><span class="pulse"></span> NEURONOVA AI STUDIO</div><h2>What's on your<br><span class="gradient-text">mind today?</span></h2><p>Ask a question, explore a project, or give your next idea a starting point.</p><div class="prompt-chips"><button type="button" data-prompt="Give me 5 creative project ideas for a beginner web developer.">Project ideas</button><button type="button" data-prompt="Help me create a realistic 7-day learning plan for cloud computing.">Learning plan</button><button type="button" data-prompt="Help me turn a big goal into small actionable steps.">Break down a goal</button></div></div>
+        <div class="chat-box">
+          <div class="chat-head"><div class="nova-avatar">✳</div><div><b>Nova Assistant</b><small><span class="online-dot"></span> Ready to explore</small></div><span class="secure-label">PRIVATE SESSION</span></div>
+          <div class="chat-messages" id="messages"><div class="message assistant-message"><span class="message-icon">✳</span><div><b>Hello, explorer.</b><p>Tell me what you're curious about. We'll figure out the next step together.</p></div></div></div>
+          <form id="prompt-form"><textarea id="prompt" rows="2" maxlength="2000" placeholder="Ask Nova anything..." required></textarea><div class="composer-bottom"><span>Be curious. There are no silly first drafts.</span><button class="send-btn" id="send-btn" type="submit">Send <span>↑</span></button></div></form>
+          <div class="mode-note" id="mode-note">AI connection is configured by the site administrator.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" id="about"><div class="closing-star">✳</div><h2>Curiosity is a <span class="gradient-text">superpower.</span></h2><p>Give your ideas the space to grow.</p><a href="#studio" class="primary-btn">Start exploring <span>→</span></a></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">✳</span> neuro<span>nova</span></a><span>Designed for curious minds · Built with Flask</span><span>© 2026 NeuroNova</span></footer>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
